@@ -4,16 +4,11 @@
 
 # Hey, I'm Alaa.
 
-**CTO at [ORBIQ](https://www.orbiq.team/)** and a senior engineering student at **Zewail City**. My focus is **cloud engineering**, bringing hardware and software together through cloud infrastructure. I work across embedded devices, backend APIs, Docker, and AWS.
+Senior engineering student at **Zewail City** and former CTO at ORBIQ. My focus is **cloud engineering**, bringing hardware and software together through cloud infrastructure. I work across embedded devices, backend APIs, Docker, and AWS.
 
-[LinkedIn](https://www.linkedin.com/in/alaayvl/) &nbsp; / &nbsp; [ORBIQ](https://www.orbiq.team/) &nbsp; / &nbsp; [All repositories](https://github.com/NotCodingRN?tab=repositories)
+[LinkedIn](https://www.linkedin.com/in/alaayvl/) &nbsp; / &nbsp; [All repositories](https://github.com/NotCodingRN?tab=repositories)
 
 ## What I'm building
-
-At **[ORBIQ](https://www.orbiq.team/)**, we're building AI companions that adapt to each learner.
-
-- **Swaya** helps children in special education practise speech and social skills.
-- **MADA** is an AI study assistant for university students.
 
 On my bench: **Sentinile**, an EGX stock prediction project combining time-series forecasting with LLM news sentiment. Private, in progress.
 
